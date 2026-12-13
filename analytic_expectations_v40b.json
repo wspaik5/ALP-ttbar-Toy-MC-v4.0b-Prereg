@@ -1,0 +1,105 @@
+{
+ "note": "Analytic expectations for v4.0b; values do not depend on any random seed.",
+ "ms_term_published": 0.001,
+ "f_mat": 0.25,
+ "scales": {
+  "1": {
+   "band_x0_pct_entry_foil": 1.0191245385655328,
+   "band_x0_pct_module": 0.48025613660619,
+   "total_x0_pct_generated": 6.782198177839812,
+   "effective_total_x0_pct_after_f_and_oblique": 1.7588185021911977,
+   "conversion_probability_per_photon": 0.013586557574208919,
+   "expected_conversions_of_1p5M_photons": 20379.836361313377,
+   "ratio_to_s1": 1.0,
+   "foil_share_of_conversions": 0.15113937416137013,
+   "tag_density_max_rel_change_vs_s1": 0.0,
+   "ms_term_armB": 0.001,
+   "ms_angular_term_armB_rad": {
+    "3.8GeV": 0.0002631578947368421,
+    "10GeV": 0.0001,
+    "50GeV": 2e-05,
+    "200GeV": 5e-06
+   },
+   "ms_angular_term_armA_rad": {
+    "3.8GeV": 0.0002631578947368421,
+    "10GeV": 0.0001,
+    "50GeV": 2e-05,
+    "200GeV": 5e-06
+   }
+  },
+  "0.5": {
+   "band_x0_pct_entry_foil": 0.5095622692827664,
+   "band_x0_pct_module": 0.240128068303095,
+   "total_x0_pct_generated": 3.391099088919906,
+   "effective_total_x0_pct_after_f_and_oblique": 0.8794092510955989,
+   "conversion_probability_per_photon": 0.006816511199571906,
+   "expected_conversions_of_1p5M_photons": 10224.766799357858,
+   "ratio_to_s1": 0.5017099557662456,
+   "foil_share_of_conversions": 0.15070165740032196,
+   "tag_density_max_rel_change_vs_s1": 0.0,
+   "ms_term_armB": 0.0007071067811865476,
+   "ms_angular_term_armB_rad": {
+    "3.8GeV": 0.00018608073189119674,
+    "10GeV": 7.071067811865477e-05,
+    "50GeV": 1.4142135623730953e-05,
+    "200GeV": 3.535533905932738e-06
+   },
+   "ms_angular_term_armA_rad": {
+    "3.8GeV": 0.0002631578947368421,
+    "10GeV": 0.0001,
+    "50GeV": 2e-05,
+    "200GeV": 5e-06
+   }
+  },
+  "0.25": {
+   "band_x0_pct_entry_foil": 0.2547811346413832,
+   "band_x0_pct_module": 0.1200640341515475,
+   "total_x0_pct_generated": 1.695549544459953,
+   "effective_total_x0_pct_after_f_and_oblique": 0.43970462554779943,
+   "conversion_probability_per_photon": 0.0034140835831420495,
+   "expected_conversions_of_1p5M_photons": 5121.125374713074,
+   "ratio_to_s1": 0.251283930053256,
+   "foil_share_of_conversions": 0.15048305959260305,
+   "tag_density_max_rel_change_vs_s1": 0.0,
+   "ms_term_armB": 0.0005,
+   "ms_angular_term_armB_rad": {
+    "3.8GeV": 0.00013157894736842105,
+    "10GeV": 5e-05,
+    "50GeV": 1e-05,
+    "200GeV": 2.5e-06
+   },
+   "ms_angular_term_armA_rad": {
+    "3.8GeV": 0.0002631578947368421,
+    "10GeV": 0.0001,
+    "50GeV": 2e-05,
+    "200GeV": 5e-06
+   }
+  },
+  "0.1": {
+   "band_x0_pct_entry_foil": 0.10191245385655329,
+   "band_x0_pct_module": 0.048025613660619,
+   "total_x0_pct_generated": 0.6782198177839813,
+   "effective_total_x0_pct_after_f_and_oblique": 0.17588185021911978,
+   "conversion_probability_per_photon": 0.0013670347017723573,
+   "expected_conversions_of_1p5M_photons": 2050.552052658536,
+   "ratio_to_s1": 0.10061670841239219,
+   "foil_share_of_conversions": 0.1503519843858279,
+   "tag_density_max_rel_change_vs_s1": 0.0,
+   "ms_term_armB": 0.00031622776601683794,
+   "ms_angular_term_armB_rad": {
+    "3.8GeV": 8.321783316232578e-05,
+    "10GeV": 3.1622776601683795e-05,
+    "50GeV": 6.324555320336758e-06,
+    "200GeV": 1.5811388300841896e-06
+   },
+   "ms_angular_term_armA_rad": {
+    "3.8GeV": 0.0002631578947368421,
+    "10GeV": 0.0001,
+    "50GeV": 2e-05,
+    "200GeV": 5e-06
+   }
+  }
+ },
+ "pixel_angular_resolution_rad": 0.0003,
+ "comment": "p_conv divides each band X0 by the sum, so a uniform scale leaves the tag density and both lambda and lambda_pos unchanged up to rounding; arm A changes only how many conversions are generated, so f_fit is expected to be unchanged in expectation. The ratio of conversion yields is slightly above s because absorption in earlier bands is weaker for thinner material."
+}

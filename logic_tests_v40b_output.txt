@@ -1,0 +1,116 @@
+Frozen modules verified (MD5).
+v3.2 modules and reference data verified (MD5).
+v3.3 modules verified (MD5).
+v3.4 module and reference data verified (MD5).
+v3.5 module and reference data verified (MD5).
+v3.6 module and reference data verified (MD5).
+v3.7 module and reference data verified (MD5); reference geometry recorded.
+v4.0 module and reference data verified (MD5).
+PASS  evaluation seeds 350-399
+PASS  calibration seeds 400-449 (j = i + 50)
+PASS  closure seeds are the v4.0 seeds 250-299
+PASS  new seeds disjoint from all earlier seeds 50-349
+PASS  seven configurations, B1 not run
+PASS  budgets 0.98/0.97/0.965
+PASS  x grid 0..400
+PASS  published MS term 1e-3 (f = 0.25)
+PASS  scale 1: z and half-widths unchanged, X0 x s
+PASS  scale 0.5: z and half-widths unchanged, X0 x s
+PASS  scale 0.25: z and half-widths unchanged, X0 x s
+PASS  scale 0.1: z and half-widths unchanged, X0 x s
+PASS  scale 1 equals the v4.0 VELO geometry
+PASS  arm A keeps the MS term
+PASS  arm B scales the MS term by sqrt(s)
+PASS  A1: state exact, DISK_X0 = X0 s f, MS term
+PASS  A0.5: state exact, DISK_X0 = X0 s f, MS term
+PASS  A0.25: state exact, DISK_X0 = X0 s f, MS term
+PASS  A0.1: state exact, DISK_X0 = X0 s f, MS term
+PASS  B0.5: state exact, DISK_X0 = X0 s f, MS term
+PASS  B0.25: state exact, DISK_X0 = X0 s f, MS term
+PASS  B0.1: state exact, DISK_X0 = X0 s f, MS term
+PASS  restore() returns reference geometry and MS term
+PASS  tampered MS term is detected
+PASS  p_conv invariant at scale 0.5 (max rel dev < 1e-12)
+PASS  p_conv invariant at scale 0.25 (max rel dev < 1e-12)
+PASS  p_conv invariant at scale 0.1 (max rel dev < 1e-12)
+Frozen modules verified (MD5).
+Frozen modules verified (MD5).
+v3.2 modules and reference data verified (MD5).
+v3.3 modules verified (MD5).
+v3.4 module and reference data verified (MD5).
+v3.5 module and reference data verified (MD5).
+v3.6 module and reference data verified (MD5).
+v3.7 module and reference data verified (MD5); reference geometry recorded.
+v4.0 module and reference data verified (MD5).
+PASS  spawn worker A1: state and MS term
+PASS  spawn worker A0.5: state and MS term
+PASS  spawn worker A0.25: state and MS term
+PASS  spawn worker A0.1: state and MS term
+PASS  spawn worker B0.5: state and MS term
+PASS  spawn worker B0.25: state and MS term
+PASS  spawn worker B0.1: state and MS term
+PASS  start method is spawn
+PASS  published v4.0 VELO reference has 50 x 3 x 6 rows
+PASS  G0 passes on an exact copy
+PASS  G0 fails on a 1e-8 relative change
+PASS  G0 tolerates 1e-10 relative change
+PASS  G0 fails on a changed stage-1 threshold
+PASS  G0 fails on a changed full-tag threshold
+PASS  G0 fails on a flipped flag
+PASS  G0 fails on NaN
+PASS  G0 fails on a missing value
+PASS  G0 fails on a missing seed
+PASS  G0 fails when one row is dropped and another duplicated (900 rows kept)
+PASS  G0 fails on a duplicated (seed, arm, x) with the total kept at 900
+PASS  G0 fails on a wrong per-seed calibration seed
+PASS  G0 fails on a wrong calibration seed in one row
+PASS  G0 fails when a worker reports a different MS term
+PASS  G0 fails when a worker reports another configuration
+PASS  G1 passes on consistent synthetic rows
+PASS  G1 fails on inconsistent n_fit
+PASS  G1 fails on wrong worker MS term
+PASS  G1 fails on zero base conversions
+PASS  G1 fails when the UL bound is violated
+PASS  G1 fails on a reused calibration seed
+PASS  G1 fails on a duplicated (seed, arm, x) with the total kept
+PASS  G1 fails on a wrong calibration seed in one row
+PASS  G2 passes with no ceiling hits
+PASS  G2 fails at 3/50 = 6% (> 5%)
+PASS  G2 passes at 2/50 = 4%
+PASS  all predictions confirmed on the nominal synthetic aggregate
+PASS  verdict SUPPORTED when C1-C4 confirmed
+PASS  C1 refuted at |delta f_fit| = 0.025
+PASS  verdict PARTIAL when only C1 refuted
+PASS  C1 confirmed at |delta f_fit| = 0.019
+PASS  C4 refuted when one B configuration differs by 0.021
+PASS  verdict NOT SUPPORTED when C1 and C4 refuted
+PASS  C2 refuted when one configuration has rho_ho >= 1.01
+PASS  S4 refuted when rho differs by 0.007
+PASS  S5 refuted at yield ratio 0.12
+PASS  S3 refuted when A1 differs from v4.0 by 0.025
+PASS  D1 confirmed when x=400 cost falls with s
+PASS  C1 boundary just below: CONFIRMED, displayed value equals compared value
+PASS  C1 boundary exactly at (0.80 vs 0.82): REFUTED, displayed value equals compared value
+PASS  C1 boundary just above: REFUTED, displayed value equals compared value
+PASS  C4 boundary just below: CONFIRMED
+PASS  C4 boundary exactly at: REFUTED
+PASS  C4 boundary just above: REFUTED
+PASS  S3 boundary just below: CONFIRMED
+PASS  S3 boundary exactly at: REFUTED
+PASS  S3 boundary just above: REFUTED
+PASS  S4 boundary just below: CONFIRMED
+PASS  S4 boundary exactly at (1.004 vs 1.006): REFUTED
+PASS  S4 boundary just above: REFUTED
+PASS  S5 boundary just inside 0.11: CONFIRMED
+PASS  S5 boundary exactly 0.11 (0.033/0.3): REFUTED
+PASS  S5 boundary just above 0.11: REFUTED
+PASS  S5 boundary exactly 0.09 (0.027/0.3): REFUTED
+PASS  S5 boundary just inside 0.09: CONFIRMED
+PASS  D2 boundary just below: CONFIRMED
+PASS  D2 boundary exactly at (0.975 vs 0.97): REFUTED
+PASS  D2 boundary just above: REFUTED
+PASS  predictions NOT EVALUATED when gates fail
+PASS  verdict NOT EVALUATED on G0 failure
+PASS  verdict INDETERMINATE (ceiling) on G2 failure
+
+97 passed, 0 failed

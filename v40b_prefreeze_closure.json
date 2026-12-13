@@ -1,0 +1,18 @@
+{
+ "g0_passed": true,
+ "g0": {
+  "n_rows": 900,
+  "seeds_ok": true,
+  "row_checks": {
+   "rows_unique_and_complete": true,
+   "seeds_exact": true,
+   "cal_seeds_j_eq_i_plus_offset": true
+  },
+  "worker_state_ok": true,
+  "n_mismatches": 0,
+  "mismatches": [],
+  "max_rel_deviation": 0.0
+ },
+ "runtime_s": 585.4,
+ "note": "Closure mode: configuration A1 on the v4.0 seeds 250-299 (calibration 300-349), compared with the published v4.0 VELO rows. No scaled configuration was run and no seed 350-449 was touched."
+}
